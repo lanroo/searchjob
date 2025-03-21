@@ -1,0 +1,49 @@
+// Estilo para hover nos cards
+.hover-shadow {
+  transition: all 0.3s ease;
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+  }
+}
+
+// Limitar número de linhas na descrição
+.card-text {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+// Estilo para badges
+.badge {
+  font-weight: 500;
+  padding: 0.5em 0.8em;
+  &.bg-light {
+    border: 1px solid #dee2e6;
+  }
+}
+
+// Ajustes para responsividade
+@media (max-width: 768px) {
+  .card-footer {
+    flex-direction: column;
+    gap: 1rem;
+    .btn {
+      width: 100%;
+    }
+  }
+}
+
+.card {
+  transition: transform 0.2s ease-in-out;
+
+  &:hover {
+    transform: translateY(-5px);
+  }
+
+  .badge {
+    font-weight: 500;
+  }
+}
