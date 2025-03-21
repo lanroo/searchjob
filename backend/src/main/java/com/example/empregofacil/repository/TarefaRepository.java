@@ -1,6 +1,6 @@
-package com.example.javafirst.repository;
+package com.example.empregofacil.repository;
 
-import com.example.javafirst.model.Tarefa;
+import com.example.empregofacil.model.Tarefa;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 

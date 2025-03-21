@@ -1,4 +1,4 @@
-package com.example.javafirst.model;
+package com.example.empregofacil.model;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;

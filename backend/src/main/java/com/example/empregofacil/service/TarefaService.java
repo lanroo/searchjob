@@ -1,8 +1,7 @@
-package com.example.javafirst.service;
+package com.example.empregofacil.service;
 
-import com.example.javafirst.model.Tarefa;
-import com.example.javafirst.repository.TarefaRepository;
-import org.springframework.beans.factory.annotation.Autowired;
+import com.example.empregofacil.model.Tarefa;
+import com.example.empregofacil.repository.TarefaRepository;
 import org.springframework.stereotype.Service;
 
 import java.util.List;
@@ -13,7 +12,6 @@ public class TarefaService {
 
     private final TarefaRepository tarefaRepository;
 
-    @Autowired
     public TarefaService(TarefaRepository tarefaRepository) {
         this.tarefaRepository = tarefaRepository;
     }

@@ -1,8 +1,7 @@
-package com.example.javafirst.controller;
+package com.example.empregofacil.controller;
 
-import com.example.javafirst.model.Tarefa;
-import com.example.javafirst.service.TarefaService;
-import org.springframework.beans.factory.annotation.Autowired;
+import com.example.empregofacil.model.Tarefa;
+import com.example.empregofacil.service.TarefaService;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
@@ -17,7 +16,6 @@ public class TarefaController {
 
     private final TarefaService tarefaService;
 
-    @Autowired
     public TarefaController(TarefaService tarefaService) {
         this.tarefaService = tarefaService;
     }

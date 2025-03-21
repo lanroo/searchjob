@@ -3,7 +3,6 @@ package com.example.empregofacil.service;
 import com.example.empregofacil.model.*;
 import com.example.empregofacil.repository.VagaRepository;
 import jakarta.persistence.EntityNotFoundException;
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -16,7 +15,6 @@ public class VagaService {
     private final VagaRepository vagaRepository;
     private final UsuarioService usuarioService;
 
-    @Autowired
     public VagaService(VagaRepository vagaRepository, UsuarioService usuarioService) {
         this.vagaRepository = vagaRepository;
         this.usuarioService = usuarioService;
